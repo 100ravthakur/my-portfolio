@@ -1209,6 +1209,14 @@ section#intro::after {
 .pv-info__desc { margin: 0 0 16px; font-size: 0.95rem; line-height: 1.6; color: rgba(243, 236, 220, 0.85); }
 .pv-info .pv-tags { margin-bottom: 20px; }
 
+.pv-client-projects {
+  margin-top: 64px;
+  padding-top: 26px;
+  border-top: 2px solid var(--paper);
+}
+.pv-client-projects .pv-tags { margin-bottom: 18px; }
+.pv-client-projects > :last-child .pv-tags { margin-bottom: 0; }
+
 /* ── Tablet / phone ── */
 @media (max-width: 960px) {
   .pv { padding: calc(5vw + 80px) 20px 110px; }

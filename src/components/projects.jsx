@@ -8,7 +8,6 @@ gsap.registerPlugin(ScrollTrigger, SplitText);
 
 /* ─────────────────────────────────────────
    DATA — from the CV
-   (WordPress client builds kept out for now, as before)
 ───────────────────────────────────────── */
 const FEATURED = {
   vol: "Vol. 01",
@@ -30,6 +29,12 @@ const FEATURED = {
   ],
   tags: ["React Native", "Expo Router", "Firebase", "Node.js", "MongoDB", "AWS"],
 };
+
+const CMS_PROJECTS = [
+  { platform: "WordPress", names: ["Valintry360", "Advayan", "Prateek Group", "Kaivalyadham", "Bullseye"] },
+  { platform: "HubSpot", names: ["Calance US"] },
+  { platform: "OpenCMS", names: ["Modernize Software"] },
+];
 
 const VOLUMES = [
   {
@@ -259,6 +264,19 @@ export default function Projects() {
           </ul>
           <div className="pv-shelf__plank" aria-hidden="true" />
         </div>
+
+        <section className="pv-client-projects" aria-labelledby="client-projects">
+          <h3 className="pv-info__title" id="client-projects">CMS client projects</h3>
+          <p className="pv-info__desc">Created pages, maintained sites, and made updates.</p>
+          {CMS_PROJECTS.map(({ platform, names }) => (
+            <div key={platform}>
+              <h4 className="pv-info__kind">{platform}</h4>
+              <ul className="pv-tags">
+                {names.map((name) => <li key={name}>{name}</li>)}
+              </ul>
+            </div>
+          ))}
+        </section>
       </div>
     </section>
   );
