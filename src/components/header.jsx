@@ -15,14 +15,6 @@ const navLinks = [
   { label: "Contact",    href: "#contact",    no: "06" },
 ];
 
-const ROLES = [
-  "Frontend Developer",
-  "React.js Developer",
-  "React Native Developer",
-  "WordPress Developer",
-  "Web Developer",
-];
-
 // Orbits the name in the hero's 3D ring
 const ORBIT = [
   "React.js", "React Native", "JavaScript", "Node.js", "WordPress",
@@ -171,37 +163,13 @@ function Navbar() {
 }
 
 /* ─────────────────────────────────────────
-   ROLE TICKER
+   ROLE
 ───────────────────────────────────────── */
-function RoleTicker() {
-  const [index,   setIndex]   = useState(0);
-  const [visible, setVisible] = useState(true);
-  const [slide,   setSlide]   = useState("idle"); // "idle" | "out" | "in"
-
-  useEffect(() => {
-    const id = setInterval(() => {
-      // slide out
-      setSlide("out");
-      setVisible(false);
-      setTimeout(() => {
-        setIndex((i) => (i + 1) % ROLES.length);
-        setSlide("in");
-        setVisible(true);
-        setTimeout(() => setSlide("idle"), 500);
-      }, 350);
-    }, 2800);
-    return () => clearInterval(id);
-  }, []);
-
+function HeroRole() {
   return (
     <p className="h3d__role">
-      <span className="h3d__role-label">Currently</span>
-      <span
-        className={`h3d__role-text h3d__role-text--${slide}`}
-        style={{ opacity: visible ? 1 : 0 }}
-      >
-        {ROLES[index]}
-      </span>
+      <span className="h3d__role-label">Open to work</span>
+      <span className="h3d__role-text">Frontend Developer</span>
     </p>
   );
 }
@@ -485,7 +453,7 @@ function Header() {
             <div className="h3d__depth h3d__depth--sticker">
               <p className="h3d__sticker">
                 <span className="h3d__sticker-dot" />
-                Open to work in Bengaluru
+                Open to work — Bengaluru or remote
               </p>
             </div>
 
@@ -507,7 +475,7 @@ function Header() {
 
             <div className="h3d__depth h3d__depth--caption">
               <div className="h3d__caption">
-                <RoleTicker />
+                <HeroRole />
                 <p className="h3d__lead">
                   I build fast, responsive websites and apps with React.js,
                   React Native and WordPress — from Figma handoff to go&#8209;live.

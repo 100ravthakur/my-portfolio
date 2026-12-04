@@ -56,11 +56,11 @@ export default function About() {
         .to(q(".ab-figure"), { scaleY: 0.94, scaleX: 1.03, transformOrigin: "50% 100%", duration: 0.05 })
         .to(q(".ab-figure"), { scaleY: 1, scaleX: 1, duration: 0.6, ease: "elastic.out(1, 0.4)" })
         .fromTo(q(".ab__inner"), { x: 0 }, { keyframes: [{ x: -8 }, { x: 6 }, { x: -3 }, { x: 0 }], duration: 0.24, ease: "none" }, "<")
-        // the 3+ burst explodes out and counts up
+        // the experience burst explodes out and counts up
         .from(q(".ab-burst"), { scale: 0, rotation: -90, duration: 0.55, ease: "back.out(2.4)" }, "<0.05")
         .fromTo({ v: 0 }, { v: 0 }, {
           v: 3, duration: 0.6, ease: "power2.out",
-          onUpdate() { if (count) count.textContent = Math.round(this.targets()[0].v) + "+"; },
+          onUpdate() { if (count) count.textContent = String(Math.round(this.targets()[0].v)); },
         }, "<")
         .from(q(".ab-gogogo span"), { autoAlpha: 0, x: 30, stagger: 0.08, duration: 0.3, ease: "power2.out" }, "<0.1")
         // heading: letters drop in like stamped type
@@ -128,7 +128,7 @@ export default function About() {
             </div>
 
             <div className="ab-burst">
-              <span className="ab-burst__num">3+</span>
+              <span className="ab-burst__num">3</span>
               <span className="ab-burst__label">years shipping</span>
             </div>
 
@@ -149,15 +149,16 @@ export default function About() {
 
           <blockquote className="ab-bubble ab-reveal">
             <p>
-              At IInfotanks I ship for <strong>11 client brands</strong> — and I've
+              At IInfotanks I shipped for <strong>11 client brands</strong> — and I've
               built the frontend for <strong>5+ full website revamps</strong>.
             </p>
           </blockquote>
 
           <div className="ab-narration ab-reveal">
             <p>
-              I'm a frontend developer with 3+ years building fast, responsive
-              websites and web apps, mostly in React.js, JavaScript and WordPress.
+              I'm a frontend developer with 3 years building fast, responsive
+              websites and web apps, mostly in JavaScript, HTML/CSS and WordPress, with React.js and
+              React Native on my own projects.
               I've also shipped a cross-platform app with React Native and Expo,
               plus full-stack projects on the MERN stack.
             </p>

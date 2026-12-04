@@ -24,7 +24,7 @@ const GROUPS = [
       { name: "JavaScript (ES6+)",        pct: 70, img: `${DEV}/javascript/javascript-original.svg`,
         note: "Interactive UI, API integration and performance work on every build." },
       { name: "React.js",                 pct: 60, img: `${DEV}/react/react-original.svg`,
-        note: "Reusable component libraries for site revamps, plus Set Sail and Weatherly." },
+        note: "Set Sail, Weatherly and this portfolio — built in React 19 with Vite and GSAP." },
       { name: "Tailwind CSS / Bootstrap", pct: 75, img: `${DEV}/tailwindcss/tailwindcss-original.svg`,
         note: "Fast, consistent responsive styling across projects." },
       { name: "Core Web Vitals / SEO",    pct: 85, img: "https://cdn.simpleicons.org/lighthouse/F44B21",

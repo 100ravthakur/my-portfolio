@@ -18,6 +18,10 @@ const FEATURED = {
   img: "/image/react native.jpg",
   link: "https://naimo.in/",
   linkLabel: "Visit naimo.in",
+  stores: [
+    { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.naimo.app" },
+    { label: "App Store", href: "https://apps.apple.com/in/app/naimo/id6775170498" },
+  ],
   points: [
     "Built for iOS and Android with separate flows for customers, vendors, delivery partners and admins.",
     "Phone OTP login and push notifications with Firebase Auth, Cloud Messaging and App Check.",
@@ -96,7 +100,7 @@ function Volume({ v }) {
           </a>
           {v.code && (
             <a className="pv-btn pv-btn--ghost" href={v.code} target="_blank" rel="noopener noreferrer">
-              Code
+              Source code
             </a>
           )}
         </div>
@@ -236,7 +240,12 @@ export default function Projects() {
               {FEATURED.tags.map((t) => <li key={t}>{t}</li>)}
             </ul>
             <div className="pv-links">
-              <a className="pv-btn pv-btn--primary" href={FEATURED.link} target="_blank" rel="noopener noreferrer">
+              {FEATURED.stores.map(({ label, href }) => (
+                <a key={label} className="pv-btn pv-btn--primary" href={href} target="_blank" rel="noopener noreferrer">
+                  {label}
+                </a>
+              ))}
+              <a className="pv-btn pv-btn--ghost" href={FEATURED.link} target="_blank" rel="noopener noreferrer">
                 {FEATURED.linkLabel}
               </a>
             </div>

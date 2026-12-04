@@ -10,19 +10,20 @@ gsap.registerPlugin(ScrollTrigger, SplitText);
 const ARCS = [
   {
     arc: "Arc 03",
-    badge: "Current",
+    badge: "1 yr 7 mos",
     role: "Web Developer",
     company: "IInfotanks",
     place: "Bengaluru",
-    period: "May 2025 – Present",
+    period: "May 2025 – Nov 2026",
     img: "/image/naruto attack.jpg",
     points: [
-      "Ship production features for 11 client brands across WordPress, HubSpot CMS (HubL) and .NET.",
+      "Shipped production features for 11 client brands across WordPress, HubSpot CMS (HubL) and .NET.",
       "Delivered the frontend for 5+ end-to-end website revamps — from design handoff to go-live.",
-      "Turn Figma designs into pixel-accurate, responsive React.js and Elementor components.",
-      "Add JSON-LD structured data, tune Core Web Vitals, and helped recover and secure a hacked WordPress site.",
+      "Turned Figma designs into pixel-accurate, responsive Elementor and HubSpot (HubL) components.",
+      "Added JSON-LD structured data and tuned Core Web Vitals.",
+      "Recovered a compromised production site — traced spam pages to a plugin rewriting .htaccess, patched it, then added 2FA, a firewall and a credential rotation.",
     ],
-    tags: ["React.js", "WordPress", "HubSpot CMS", "OpenCMS", ".NET", "JSON-LD"],
+    tags: ["Elementor", "WordPress", "HubSpot CMS", "OpenCMS", ".NET", "JSON-LD"],
   },
   {
     arc: "Arc 02",
@@ -176,7 +177,7 @@ export default function Experience() {
           </p>
           <h2 className="xp-heading xp-reveal">The story so far.</h2>
           <p className="xp-sub xp-reveal">
-            3+ years shipping fast, responsive websites and apps across
+            3 years shipping fast, responsive websites and apps across
             WordPress, HubSpot CMS, React and React Native.
           </p>
         </header>
